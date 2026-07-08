@@ -1,0 +1,38 @@
+.btn {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 22px;
+  text-decoration: none;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+.btn--primary {
+  background: var(--accent-blue);
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background: var(--accent-blue-dim);
+  transform: translateY(-2px);
+}
+
+.btn--ghost {
+  border: 1px solid var(--line-strong);
+  color: var(--text);
+}
+
+.btn--ghost:hover {
+  border-color: var(--accent-amber);
+  color: var(--accent-amber);
+}
+
+@media (max-width: 760px) {
+  .btn {
+    width: 100%;
+  }
+}
